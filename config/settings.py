@@ -38,6 +38,8 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles", 
     'quests', 
+    'api', 
+    'rest_framework', 
 ]
 
 MIDDLEWARE = [
