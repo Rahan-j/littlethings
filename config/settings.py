@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'quests', 
     'api', 
     'rest_framework', 
+    "accounts.apps.AccountsConfig",  
 ]
 
 MIDDLEWARE = [
